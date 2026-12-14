@@ -11,7 +11,6 @@ import alertRoutes from './alertRoutes';
 import reportRoutes from './reportRoutes';
 import nlpRoutes from './nlpRoutes';
 import whatIfRoutes from './whatIfRoutes';
-
 const router = Router();
 
 router.use('/auth', authRoutes);

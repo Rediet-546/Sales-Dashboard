@@ -1,0 +1,3 @@
+import salesRoutes from './salesRoutes';
+// ...
+router.use('/sales', salesRoutes);
